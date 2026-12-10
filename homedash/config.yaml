@@ -1,5 +1,5 @@
 name: Homeverse HUD
-version: "0.15.1"
+version: "0.15.2"
 image: ghcr.io/samarth19990-dot/homeverse-hud
 slug: homedash
 description: Family wall dashboard with a 3D house, per-person accounts and permissions, connected apps and a free built-in assistant
