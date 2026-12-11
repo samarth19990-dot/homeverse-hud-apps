@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.17.10
+
+- Viewer accounts and view-only links never see cameras (no pictures, live views, doorbell or intercom) or the calendar; the server refuses them.
+
 ## 0.17.9
 
 - New Viewer (look only) accounts: create them yourself in Settings → Family with a password and an optional time limit; they can browse but never control anything, and the calendar, bills, cars and assistant stay hidden.
