@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.21.0
+
+- Hands-free voice. Say "Hey Jarvis" to the wall screen and just talk: no tap needed. Turn it on per screen in the assistant → 🎙 Hands-free. The wake word is heard by a small model running on the screen itself, so nothing leaves it until you say the name. Then the screen's own speech recognition (on iPad, Apple's) hears your request.
+- A full-screen conversation: a glowing orb listens, thinks and talks, shows what you said and the answer, and keeps listening for a follow-up so you can talk back and forth. Tap anywhere or × to stop.
+- The assistant now has a name and a personality. It's called Jarvis by default; the owner can rename it. It greets you by name and says how the house is ("how are you"). "Good morning" gives a briefing: weather, today's calendar, timers, the shopping list and anything left open. If you have a Good morning routine, that runs too. It also tells jokes.
+- Family memory. "Jarvis, remember that Mia's birthday is May 3", "where are my keys?", "forget that". Things about you stay yours; things about the house are shared with the family. Everything is kept only on your hub. See it, add to it and delete it under 🎙 Hands-free → What Jarvis remembers.
+- Announcements: "tell everyone dinner is ready" or "tell Mia to come downstairs" speaks on every wall screen, and on the HomePods you pick. Welcome-home greetings: when someone arrives, the wall screens say hello by name.
+- HomePods and other speakers can speak the answers through Home Assistant (choose per screen: this screen, a speaker or both). HomePods can't listen: Apple keeps their microphones for Siri.
+- Pick the voice on each screen. On iPad, download a Premium or Enhanced voice (Settings → Accessibility → Spoken Content → Voices) for the most natural sound. You can change its speed too.
+- Your own wake word: upload a model trained with the free livekit-wakeword tool (for example "Hey Homeverse").
+- ChatGPT as the backup AI: keep the free OpenRouter model as the main one, sign in with ChatGPT as well, and ChatGPT answers whenever the free model is busy.
+- Hands-free needs the dashboard to be opened from its https address (the Home Assistant app, Nabu Casa or Tailscale https link), because browsers only allow the microphone on secure pages.
+
 ## 0.20.4
 
 - Rooms Board is calmer and more immersive. The glow is softer, the darker edges draw you in, and rooms with lights on breathe gently.
