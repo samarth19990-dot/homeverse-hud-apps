@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.20.3
+
+- Rooms Board has a new futuristic look: black glass cards with cut corners, ember-orange glow and a faint grid behind. Rooms with more lights on glow brighter.
+- The phone-style switches are gone. Each device now has an octagonal power cell that lights up orange when it's on.
+- Brightness is now a row of ten angled segments: tap one to set the light to that level (it turns the light on if it's off).
+- Updates now build reliably for every kind of hub (Raspberry Pi included).
+
+## 0.20.2
+
+- New dashboard: Rooms Board. Every room is a card with all of its devices as real controls: on/off switches, a brightness slider for each light that's on, + and − for thermostats, and Lock/Unlock or Open/Close for doors (PIN where needed). Warm cream and terracotta, whatever theme you pick.
+- Each card shows the room's temperature, humidity, whether someone's there and how many things are on, with Lights on / Lights off for the whole room. The more lights are on, the warmer the card glows.
+- Tabs for All rooms, Active now, each floor and your ★ favourites. Cards flow in columns, so nothing scrolls sideways.
+- Top bar: locks, alarm, power now and "All lights off"; your scenes sit along the bottom.
+- Customize: order rooms by most active, floor or name; roomy or compact cards; show sensors in each room.
+
+## 0.20.1
+
+- New dashboard: Family Pinboard. A cork board for the whole family, with its own warm paper-and-cork look whatever theme you pick.
+- Sticky notes for who's home and the weather (with + and − for the thermostat), a wall calendar with this month's events and bills, and a bills receipt where a tap crosses a bill off as paid.
+- Light magnets: tap a room to switch its lights, or "All off". A doors clipboard locks and unlocks (with your PIN where needed), plus "Lock up for the night".
+- Camera prints (the camera with motion first), a car luggage tag, scenes and "Today at home".
+- Family notes: tap "Pin a note", write it and pick a colour. Everyone in the family sees it on their board, and anyone can take it down.
+- Customize: cork, green felt or fridge-door background; 0, 2 or 4 camera prints; family notes on or off.
+
 ## 0.20.0
 
 - Two new dashboards, each with a look of its own whatever theme you pick. Choose yours in Profile → Dashboard or from the layout button; it follows you to every screen you sign in on.
