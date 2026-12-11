@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.21.2
+
+- Jarvis is heard on iPhone and inside the Home Assistant app. Replies on iPhone and iPad now play as an audio file made by Home Assistant's text-to-speech (Piper, Google Translate or Home Assistant Cloud), which plays on the loudspeaker even in Silent mode. The browser's own voice is still used on other screens, and as a backup. Choose per screen under 🎙 Hands-free → Speak with.
+- The assistant picks a text-to-speech engine that actually works: Piper first, then Google Translate, then Home Assistant Cloud, and it skips engines that are unavailable.
+
 ## 0.21.1
 
 - Spoken replies are now heard on iPhone and iPad. Right after the microphone was in use, Safari was playing the answer through the quiet earpiece (or muting it with the silent switch). The screen now switches back to the loudspeaker before it talks, waits a moment for the microphone to let go, and tries again if the first attempt makes no sound. Announcements pause the wake word while they play.
