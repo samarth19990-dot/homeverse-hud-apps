@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.19.0
+
+- Five new dashboards, each built differently (not just new colours). Pick yours in Profile → Dashboard or from the layout button; it follows you to every screen you sign in on.
+- Living Plan: every floor drawn flat as an architect's plan, side by side. Rooms glow by lights, temperature, motion or power, and every device is a dot you tap right on the plan.
+- Orbit: your rooms orbit the home like planets (they glow when lights are on and pulse with motion). Tap a room and its devices orbit it instead.
+- Day River: one timeline across the screen: what happened at home, the sun and sky, power, and the calendar and bills ahead. Swipe to travel in time.
+- Storyline: the house in plain sentences ("The garage door is open"); every highlighted phrase is a control, with suggestions beside it.
+- Frames: one big card at a time (clock, security, climate, power, lights, what's next, cameras, cars, scenes), like a picture frame; turns by itself on a quiet wall.
+- Customize each one (what it shows, the order, how it colours rooms, text size, how often Frames turns), saved with your profile. Every theme works with every dashboard.
+
 ## 0.18.0
 
 - Themes: pick your own look in Profile → Look. It follows you to every screen you sign in on, and a wall tablet keeps its own.
