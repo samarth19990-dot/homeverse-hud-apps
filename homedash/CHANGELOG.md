@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.17.9
+
+- New Viewer (look only) accounts: create them yourself in Settings → Family with a password and an optional time limit; they can browse but never control anything, and the calendar, bills, cars and assistant stay hidden.
+- View-only share links that expire (15 minutes to 24 hours), with cameras optional and listen-only.
+- From the public web address (Tailscale Funnel or a Cloudflare tunnel), only Viewer accounts can sign in and nothing can be changed.
+
 ## 0.17.8
 
 - Release notes for every version now show in Home Assistant's update dialog and on each release.
