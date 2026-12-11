@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.21.1
+
+- Spoken replies are now heard on iPhone and iPad. Right after the microphone was in use, Safari was playing the answer through the quiet earpiece (or muting it with the silent switch). The screen now switches back to the loudspeaker before it talks, waits a moment for the microphone to let go, and tries again if the first attempt makes no sound. Announcements pause the wake word while they play.
+- Hands-free no longer makes the dashboard laggy. The wake word model now runs in a background worker instead of on the page, so drawing the house never waits for it, and a slow phone skips audio rather than piling it up. The "Say Hey Jarvis" button no longer blurs the 3D view behind it on every frame.
+
 ## 0.21.0
 
 - Hands-free voice. Say "Hey Jarvis" to the wall screen and just talk: no tap needed. Turn it on per screen in the assistant → 🎙 Hands-free. The wake word is heard by a small model running on the screen itself, so nothing leaves it until you say the name. Then the screen's own speech recognition (on iPad, Apple's) hears your request.
