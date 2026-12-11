@@ -1,0 +1,98 @@
+# Changelog
+
+## 0.17.8
+
+- Release notes for every version now show in Home Assistant's update dialog and on each release.
+
+## 0.17.7
+
+- Sharper 3D house: renders at your screen's full resolution, with crisper siding and roof textures and finer shadows.
+- The house keeps its own colours at night: a gentler night lift and a darker roof that no longer washes out.
+- Govee roofline lights follow each segment's live colour and brightness, including while an effect is running.
+
+## 0.17.6
+
+- Connect a car: BMW CarData and VW Group now say that US cars can't connect yet.
+
+## 0.17.5
+
+- Connect a car: the VW Group plugin shows Sign in once it's installed.
+
+## 0.17.4
+
+- Calendar, Security and Cars each get their own tab; cards no longer squeeze side by side.
+- The tab bar scrolls sideways when the tabs don't fit.
+- Cars tab: new "+ Connect a car" lists every major brand with its Home Assistant sign-in (built-in or community add-on).
+
+## 0.17.3
+
+- Doorbell camera drawn on the correct side of the front door.
+- More detailed street-parked SUV model.
+
+## 0.17.2
+
+- Rooms & places editor: rename rooms, add your own and place them on the map (required names for LiDAR scans).
+- Night look setting (Map → Night): Clear, with a roof outline against the sky, or Natural.
+- Outdoor cameras are drawn black; a separate curb check finds a car parked on the street.
+
+## 0.17.1
+
+- Side cameras sit under the lower roof.
+
+## 0.17.0
+
+- Outdoor cameras appear on the 3D house at their real spots, with live floodlight beams and a motion light; tap one to open its feed.
+- A car parked at the street curb is detected from the camera and shown on the map.
+
+## 0.16.9
+
+- Full-screen map: big lock, garage and alarm dials in a side column.
+- The map returns to the outside view after one minute without a touch.
+
+## 0.16.8
+
+- Picking a room shows only that room's accessories and tabs; the status summary has its own line.
+
+## 0.16.7
+
+- Garage doors roll and front and deck doors swing on the 3D house when they open or close.
+
+## 0.16.6
+
+- Intercom Unlock falls back to a working twin lock when the linked lock is offline.
+
+## 0.16.5
+
+- PIN keypad shows above full-screen layouts.
+- Listen and Talk buttons on the intercom and every live camera.
+- The doorbell pop-up watches every ding sensor.
+
+## 0.16.4
+
+- Full-screen 3D touch fix.
+
+## 0.16.3
+
+- Built-in self-test for installers.
+
+## 0.16.2
+
+- Fix for fans that turned themselves back on when switched off.
+
+## 0.16.1
+
+- Camera view setting per camera (Auto, Always live, Snapshot, Off until tapped).
+- Doorbell intercom call with Unlock behind your PIN; it hangs up when the door opens.
+
+## 0.16.0
+
+- Panels menu: Auto, Show or Hide each panel and change their order. Auto hides panels your home has no data for.
+
+## 0.15.4
+
+- New HOMEVERSE HUD branding with the version number in the corner.
+
+## 0.15.3
+
+- Motion sensors are folded into their rooms.
+- Owner Accessories tab with inline rename and room picker.
