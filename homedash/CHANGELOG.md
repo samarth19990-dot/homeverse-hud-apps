@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.20.0
+
+- Two new dashboards, each with a look of its own whatever theme you pick. Choose yours in Profile → Dashboard or from the layout button; it follows you to every screen you sign in on.
+- Security Desk: a wall of your cameras (stills or live video, 4 to 12 of them, you pick which), the alarm with Disarm / Home / Away, every door and lock, the doorbell with View · Talk and Unlock, smoke, leak and window sensors, and a timeline of today's detections (from AI watch when it runs). Black, white and signal red.
+- Cockpit: an aircraft-style panel. Warning lights across the top for garage, locks, alarm, doors, leaks, batteries, motion, lights and car; three big gauges you choose (power, inside, outside, car battery, bill, people home); a switch panel for lights; a display with Rooms, Cameras, Energy, Calendar and Log; and a master caution list with Acknowledge and Secure house.
+- Frames stays. Living Plan, Orbit, Day River and Storyline are gone; if you had one picked you're back on Classic.
+
 ## 0.19.1
 
 - New AI watch (Security → AI watch): optional camera recognition that runs entirely on your hub. No picture, face or result leaves your home. It is off until you turn it on.
