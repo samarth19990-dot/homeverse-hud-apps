@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.17.11
+
+- The dashboard stays awake: the night clock screen is off unless you turn it on (Profile → Night mode).
+
 ## 0.17.10
 
 - Viewer accounts and view-only links never see cameras (no pictures, live views, doorbell or intercom) or the calendar; the server refuses them.
