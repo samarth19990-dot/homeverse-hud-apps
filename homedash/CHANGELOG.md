@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.19.1
+
+- New AI watch (Security → AI watch): optional camera recognition that runs entirely on your hub. No picture, face or result leaves your home. It is off until you turn it on.
+- Pick what to watch for: Intruder, Someone is here, Loitering, Pets, Vehicles and Possible fall (elder care). For each one, choose the cameras (one or many), when it runs (always, for a set time, when the alarm is armed, at night or on a schedule) and what happens (keep a record, notify phones or an urgent alert).
+- Possible fall: a critical phone alert with an "I'm on it" button. If nobody answers, it texts and then calls your emergency contacts through your own Twilio account. It is not a medical alert service and never calls 911.
+- What it saw: a timeline of events with the picture, kept for 7 days by default (you choose 1 to 90).
+- Try a camera now: see what the model recognises in a camera's current picture.
+- Add accessories → Scan a code: scan the QR code with the camera, take a photo of it (works on any tablet, no https needed), or type it. Matter, HomeKit, Z-Wave SmartStart and Zigbee install codes are recognised by themselves.
+- Matter: pair a brand-new device, or one already in Apple Home, Google Home or Alexa with its share code.
+- New Zigbee & Z-Wave tab: open the Zigbee network (ZHA or Zigbee2MQTT) or start Z-Wave pairing, approve security and enter the device PIN right on the dashboard, and see each new device as it joins.
+- New Radios tab: which networks Home Assistant runs (Matter, Bluetooth, Thread, ZHA, Zigbee2MQTT, Z-Wave), what's missing and what to plug in, and which Thread network new devices join (Home Assistant's own or your Apple TV / HomePod one).
+
 ## 0.19.0
 
 - Five new dashboards, each built differently (not just new colours). Pick yours in Profile → Dashboard or from the layout button; it follows you to every screen you sign in on.
