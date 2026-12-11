@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.4
+
+- Rooms Board is calmer and more immersive. The glow is softer, the darker edges draw you in, and rooms with lights on breathe gently.
+- Power cells that are on now glow from inside (orange ring and icon) instead of being solid orange. Brightness segments and buttons are toned down too.
+
 ## 0.20.3
 
 - Rooms Board has a new futuristic look: black glass cards with cut corners, ember-orange glow and a faint grid behind. Rooms with more lights on glow brighter.
