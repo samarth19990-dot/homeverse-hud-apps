@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.18.0
+
+- Themes: pick your own look in Profile → Look. It follows you to every screen you sign in on, and a wall tablet keeps its own.
+- Living Sky follows the real sky outside (dawn, noon, golden hour, dusk, night) and tints with clouds, snow and storms.
+- Aurora Pulse: slow northern lights behind the dashboard that turn from calm teal to magenta as the house draws more power.
+- Blueprint (architect's drafting paper; switches the 3D house to its Blueprint map), Ember Command (amber command deck) and Daylight Glass (a bright light theme).
+- For comfort and access: Graphite Pro (flat, lightest on older tablets), High Contrast (black, white and yellow, larger text) and Night Red (dim red for bedrooms).
+- Optional automatic switch at sunrise and sunset between a day theme and a night theme.
+
 ## 0.17.11
 
 - The dashboard stays awake: the night clock screen is off unless you turn it on (Profile → Night mode).
